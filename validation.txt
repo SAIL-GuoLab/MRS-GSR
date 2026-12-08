@@ -1,0 +1,18 @@
+test_domain_and_parallel (test_mrs_registration.TestRegistration.test_domain_and_parallel) ... ok
+test_exact_sign_and_amplitude (test_mrs_registration.TestRegistration.test_exact_sign_and_amplitude) ... ok
+test_groupwise_and_outlier (test_mrs_registration.TestRegistration.test_groupwise_and_outlier) ... ok
+test_noisy_reference (test_mrs_registration.TestRegistration.test_noisy_reference) ... ok
+test_validation (test_mrs_registration.TestRegistration.test_validation) ... ok
+test_wrap_and_bound (test_mrs_registration.TestRegistration.test_wrap_and_bound) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.720s
+
+OK
+
+Groupwise gauge-adjusted frequency RMSE=0.02899 Hz, phase RMSE=0.32084 deg
+Converged=True, iterations=4, outlier weight=0.00000, median similarity=0.99417
+Weighted mean correction: 0.0000007 Hz, -0.0000102 deg
+
+Fixed reference frequency RMSE=0.02913 Hz, phase RMSE=0.32324 deg
+Python 3.13.5 NumPy 2.3.5 SciPy 1.17.0
